@@ -36,6 +36,10 @@ Question ou demande de décision d’un agent qui attend encore une intervention
 
 Accord donné au **coordinateur** pour effectuer une seule fois l’action annoncée, sur la cible qu’il vient de préciser.
 
+**Autorisation des fournisseurs**
+
+Accord donné en configurant un fournisseur pour la voix ou le **coordinateur**. Il vaut pour tous les **threads** et couvre la transmission des seules données nécessaires aux usages choisis.
+
 **Dictée**
 
 Message oral destiné à l’agent d’un **thread**. Une dictée est libre quand elle ne répond à aucune **demande en attente**.
