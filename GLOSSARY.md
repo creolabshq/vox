@@ -28,6 +28,14 @@ Changement de **thread actif** demandé ou accepté par la personne. Chaque **th
 
 Question ou demande de décision d’un agent qui attend encore une intervention dans son **thread** d’origine.
 
+**Approbation d’outil**
+
+**Demande en attente** dans T3 Code qui invite la personne à autoriser ou à refuser l’utilisation d’un outil par un agent.
+
+**Confirmation**
+
+Accord donné au **coordinateur** pour effectuer une seule fois l’action annoncée, sur la cible qu’il vient de préciser.
+
 **Dictée**
 
 Message oral destiné à l’agent d’un **thread**. Une dictée est libre quand elle ne répond à aucune **demande en attente**.
