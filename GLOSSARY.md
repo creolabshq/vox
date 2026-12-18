@@ -55,3 +55,19 @@ Message oral destiné à l’agent d’un **thread**. Une dictée est libre quan
 **Lecture vocale**
 
 Restitution à voix haute d’un message. Couper la lecture laisse l’**exécution** en cours.
+
+**Mode audio**
+
+Manière, commune à tous les **threads**, dont la personne et Vox se partagent la parole : **mode tour par tour** ou **mode fluide**. Une **bascule** ne le change pas.
+
+**Mode tour par tour**
+
+**Mode audio** par défaut. Pendant la **lecture vocale**, Vox n’entend que la coupure et la réponse à une **bascule** proposée. Une **dictée** n’y part qu’à une **fin de prise de parole** signalée explicitement, à la voix ou d’un appui, jamais sur un silence.
+
+**Mode fluide**
+
+**Mode audio** où la personne peut parler par-dessus la **lecture vocale**. Une **dictée** y part à la **fin de prise de parole** détectée.
+
+**Fin de prise de parole**
+
+Moment où Vox tient une prise de parole de la personne pour terminée. Pour une **dictée**, elle déclenche l’envoi. On évite « fin de tour », qui se confond avec la fin d’une **exécution**.
