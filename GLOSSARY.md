@@ -28,9 +28,21 @@ Consigne adressée au **coordinateur** pour piloter Vox, par exemple demander un
 
 Changement de **thread actif** demandé ou accepté par la personne. Chaque **thread** conserve son contexte.
 
+**Proposition de bascule**
+
+Invitation du **coordinateur** à passer à un **thread** précis. L’accepter change le **thread actif** sans répondre à une **demande en attente**.
+
+**Annonce groupée**
+
+Annonce du **coordinateur** qui signale plusieurs **threads** sans lire leurs questions. Elle peut inclure une seule **proposition de bascule**.
+
 **Demande en attente**
 
-Question ou demande de décision d’un agent qui attend encore une intervention dans son **thread** d’origine.
+Question ou demande de décision d’un agent qui attend encore une intervention dans son **thread** d’origine. Vox dit que le **thread** « attend » seulement si T3 Code confirme que la demande est toujours ouverte.
+
+**Rattrapage**
+
+Bilan des **demandes en attente** que Vox a pu vérifier au retour dans l’application ou après une coupure. Chaque **thread** y compte une seule fois, même si plusieurs de ses demandes restent ouvertes.
 
 **Question structurée**
 
@@ -62,7 +74,7 @@ Manière, commune à tous les **threads**, dont la personne et Vox se partagent 
 
 **Mode tour par tour**
 
-**Mode audio** par défaut. Pendant la **lecture vocale**, Vox n’entend que la coupure et la réponse à une **bascule** proposée. Une **dictée** n’y part qu’à une **fin de prise de parole** signalée explicitement, à la voix ou d’un appui, jamais sur un silence.
+**Mode audio** par défaut. Pendant la **lecture vocale**, Vox n’entend que la coupure et la réponse à une **proposition de bascule**. Une **dictée** n’y part qu’à une **fin de prise de parole** signalée explicitement, à la voix ou d’un appui, jamais sur un silence.
 
 **Mode fluide**
 
