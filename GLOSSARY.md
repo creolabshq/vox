@@ -62,7 +62,7 @@ Manière, commune à tous les **threads**, dont la personne et Vox se partagent 
 
 **Mode tour par tour**
 
-**Mode audio** par défaut. Pendant la **lecture vocale**, Vox n’entend que la coupure et la réponse à une **bascule** proposée. Une **dictée** n’y part que sur un signal explicite de fin.
+**Mode audio** par défaut. Pendant la **lecture vocale**, Vox n’entend que la coupure et la réponse à une **bascule** proposée. Une **dictée** n’y part qu’à une **fin de prise de parole** signalée explicitement, à la voix ou d’un appui, jamais sur un silence.
 
 **Mode fluide**
 
@@ -70,4 +70,4 @@ Manière, commune à tous les **threads**, dont la personne et Vox se partagent 
 
 **Fin de prise de parole**
 
-Moment où Vox tient une prise de parole de la personne pour terminée. Pour une **dictée**, elle déclenche l’envoi. Préféré à « fin de tour », qui se confond avec une **exécution**.
+Moment où Vox tient une prise de parole de la personne pour terminée. Pour une **dictée**, elle déclenche l’envoi. On évite « fin de tour », qui se confond avec la fin d’une **exécution**.
