@@ -18,7 +18,11 @@ Travail qu’un agent effectue dans un **thread**. Il peut se poursuivre pendant
 
 **Coordinateur**
 
-Interlocuteur de Vox qui distingue les commandes de navigation des messages destinés aux agents et accompagne les changements de **thread actif**.
+Interlocuteur de Vox qui distingue les **commandes** des **dictées**. Il identifie le **thread** visé et, le cas échéant, la **demande en attente** à laquelle la personne répond.
+
+**Commande**
+
+Consigne adressée au **coordinateur** pour piloter Vox, par exemple demander une **bascule**, couper la **lecture vocale** ou interrompre une **exécution**.
 
 **Bascule**
 
@@ -27,6 +31,10 @@ Changement de **thread actif** demandé ou accepté par la personne. Chaque **th
 **Demande en attente**
 
 Question ou demande de décision d’un agent qui attend encore une intervention dans son **thread** d’origine.
+
+**Question structurée**
+
+Question d’un agent qui précise la forme de réponse attendue dans une **demande en attente** identifiable. T3 Code rattache la réponse à cette question.
 
 **Approbation d’outil**
 
